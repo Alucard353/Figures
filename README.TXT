@@ -41,3 +41,14 @@ The project also demonstrates
 A good second project to look at after this is "picture", which adds a class
 to those ones in this project. That class (named "Picture") uses the shapes
 to draw a picture. It can be used to experiment with coding.
+
+***************** Anwsers ************
+
+Q:1 
+Moving an object down twice or three times makes said object move a certain amount of studs per call, also calling for an object to be invsble causes an object to be invisible.
+Q:2
+Trying to make an object change colors to a string color that isn't valid it won't change.
+Q:3 
+
+
+
